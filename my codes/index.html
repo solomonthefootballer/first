@@ -1,0 +1,113 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celebrity Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar container">
+            <a class="brand" href="#home">Solo</a>
+            <button class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li class="nav-item"><a href="#home">Home</a></li>
+                <li class="nav-item"><a href="#gallery">Gallery</a></li>
+                <li class="nav-item"><a href="#about">About</a></li>
+                <li class="nav-item"><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" aria-label="Toggle Theme">
+                <svg viewBox="0 0 24 24" class="icon"><path d="M12 3a9 9 0 0 0 0 18 9 9 0 0 1 0-18z"/></svg>
+            </button>
+        </nav>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="container hero-content">
+            <h1 class="headline">Welcome to the Gallery</h1>
+            <p class="subhead">Explore a curated collection of memorable moments and striking visuals.</p>
+            <div class="actions">
+                <a href="#gallery" class="btn primary">View Gallery</a>
+                <a href="#about" class="btn outline">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-shapes" aria-hidden="true"></div>
+    </section>
+
+    <section id="gallery" class="section gallery-section">
+        <div class="container">
+            <header class="section-header">
+                <h2>Featured Gallery</h2>
+                <p>Tap an image to view it larger.</p>
+            </header>
+            <div class="gallery-grid">
+                <figure class="card reveal"><img src="1.JPG" alt="Gallery image 1"><figcaption>Image 1</figcaption></figure>
+                <figure class="card reveal"><img src="2.JPG" alt="Gallery image 2"><figcaption>Image 2</figcaption></figure>
+                <figure class="card reveal"><img src="3.JPG" alt="Gallery image 3"><figcaption>Image 3</figcaption></figure>
+                <figure class="card reveal"><img src="4.JPG" alt="Gallery image 4"><figcaption>Image 4</figcaption></figure>
+            </div>
+        </div>
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+            <button class="lightbox-close" aria-label="Close">×</button>
+            <img class="lightbox-image" alt="Expanded preview" />
+            <p class="lightbox-caption"></p>
+        </div>
+    </section>
+
+    <section id="about" class="section about-section">
+        <div class="container about-wrap">
+            <div class="about-media reveal">
+                <img src="2.JPG" alt="About image">
+            </div>
+            <div class="about-content reveal">
+                <h2>About Us</h2>
+                <p class="lead">We capture stories worth sharing.</p>
+                <ul class="about-list">
+                    <li><strong>Creative</strong> perspectives and authentic moments.</li>
+                    <li><strong>Community</strong> focused and value-driven.</li>
+                    <li><strong>Excellence</strong> in craft and presentation.</li>
+                </ul>
+                <div class="stats">
+                    <div class="stat"><span class="num">150+</span><span class="label">Projects</span></div>
+                    <div class="stat"><span class="num">50K</span><span class="label">Views</span></div>
+                    <div class="stat"><span class="num">5⭐</span><span class="label">Ratings</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section cta-section">
+        <div class="container cta-wrap">
+            <h2>Like what you see?</h2>
+            <p>Get in touch for collaborations, events, or custom shoots.</p>
+            <a href="mailto:contact@example.com" class="btn primary">Contact Us</a>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container footer-wrap">
+            <p>© <span id="year"></span> Solo. All rights reserved.</p>
+            <div class="socials">
+                <a href="#" aria-label="Instagram" class="social">
+                    <svg viewBox="0 0 24 24" class="icon"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm6-1a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg>
+                </a>
+                <a href="#" aria-label="Twitter" class="social">
+                    <svg viewBox="0 0 24 24" class="icon"><path d="M22 5.8c-.7.3-1.5.6-2.3.7.8-.5 1.4-1.2 1.7-2.1-.8.5-1.7.9-2.6 1.1C18 4.6 17 4 15.8 4c-2.2 0-3.9 2-3.4 4.2-3.3-.2-6.3-1.8-8.3-4.3-1 1.8-.5 4.1 1.2 5.3-.6 0-1.2-.2-1.7-.5 0 2 1.4 3.8 3.4 4.2-.6.2-1.2.2-1.8.1.5 1.6 2 2.8 3.7 2.8-1.7 1.4-3.8 2-6 1.8 1.9 1.2 4.2 1.9 6.6 1.9 8 0 12.5-6.9 12.2-13.1.8-.5 1.5-1.2 2-2z"/></svg>
+                </a>
+            </div>
+        </div>
+        <button class="back-to-top" aria-label="Back to top">↑</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
